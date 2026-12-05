@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVA DIGITAL crea páginas web personalizadas, modernas y adaptadas a móviles para negocios y emprendedores.">
+  <meta name="theme-color" content="#090910">
+  <title>NOVA DIGITAL | Tu visión, nuestra creación</title>
+  <style>
+    :root{--bg:#090910;--panel:#11111d;--text:#f7f7fb;--muted:#b5b5c6;--purple:#a78bfa;--pink:#e879f9;--line:rgba(255,255,255,.11);--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(124,58,237,.2),transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,9,16,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.12em}.brand b{color:var(--purple)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;background:linear-gradient(100deg,#8b5cf6,#c084fc);color:#090910;font-weight:800;box-shadow:0 8px 30px rgba(139,92,246,.24);transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.secondary{background:transparent;color:white;border:1px solid var(--line);box-shadow:none}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.eyebrow{color:#c4b5fd;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:800}.hero h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0}.hero h1 span{background:linear-gradient(90deg,#c4b5fd,#e879f9);background-clip:text;color:transparent}.lead{font-size:1.12rem;color:var(--muted);max-width:610px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .visual{min-height:390px;border:1px solid var(--line);border-radius:28px;padding:22px;background:linear-gradient(145deg,rgba(139,92,246,.16),rgba(17,17,29,.94));box-shadow:0 30px 90px rgba(0,0,0,.35);position:relative;overflow:hidden}.visual:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#8b5cf6;filter:blur(100px);opacity:.25;right:-40px;top:-50px}.window{position:relative;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:#0d0d17;overflow:hidden}.windowbar{padding:13px 16px;border-bottom:1px solid var(--line);display:flex;gap:7px}.dot{width:8px;height:8px;border-radius:50%;background:#a78bfa}.mock{padding:28px}.mock small{color:#c4b5fd;letter-spacing:.16em}.mock h3{font-size:2rem;line-height:1.08;margin:13px 0}.mock p{color:var(--muted);font-size:.9rem}.mockgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}.mockgrid div{height:76px;border-radius:12px;background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(232,121,249,.08));border:1px solid var(--line)}
+    section{padding:76px 0}.sectionhead{max-width:680px;margin-bottom:34px}.sectionhead h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:10px 0}.sectionhead p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:rgba(17,17,29,.8);border:1px solid var(--line);border-radius:20px;padding:25px}.icon{width:44px;height:44px;border-radius:13px;background:rgba(167,139,250,.15);display:grid;place-items:center;color:#d8b4fe;font-size:1.3rem}.card h3{margin:17px 0 8px}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .work{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--panel)}.projectart{height:190px;background:linear-gradient(135deg,#171329,#30205a 55%,#10101a);display:grid;place-items:center;font-size:2rem;font-weight:900;letter-spacing:.08em;color:#e9ddff}.projectbody{padding:21px}.projectbody p{color:var(--muted);margin:7px 0 0;font-size:.94rem}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stepnum{font-size:.8rem;color:#c4b5fd;letter-spacing:.14em;font-weight:800}
+    .cta{padding:42px;border-radius:28px;border:1px solid rgba(196,181,253,.25);background:linear-gradient(120deg,rgba(124,58,237,.22),rgba(17,17,29,.95));display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:8px 0}.cta p{color:var(--muted);margin:0}
+    footer{padding:30px 0 42px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.social{color:#d8b4fe}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:72px 0 55px;gap:35px}.visual{min-height:330px}.cards,.steps{grid-template-columns:1fr}.navlinks{display:none}.work{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#inicio">NOVA <b>DIGITAL</b></a>
+  <div class="navlinks"><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#portafolio">Portafolio</a><a href="#contacto">Contacto</a></div>
+  <a class="btn" href="#contacto">Hablemos</a>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="inicio">
+    <div><div class="eyebrow">Diseño web · Ideas que toman forma</div>
+      <h1>Tu visión.<br><span>Nuestra creación.</span></h1>
+      <p class="lead">Creamos páginas web personalizadas para negocios y emprendedores. Diseños modernos, adaptados a celulares y pensados alrededor de lo que tu proyecto necesita.</p>
+      <div class="actions"><a class="btn" href="https://www.instagram.com/novadigital.studio.us/" target="_blank" rel="noopener">Escríbenos por Instagram</a><a class="btn secondary" href="#portafolio">Ver demostración</a></div>
+    </div>
+    <div class="visual" aria-label="Vista ilustrativa de un diseño web"><div class="window"><div class="windowbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="mock"><small>NOVA DIGITAL / WEB STUDIO</small><h3>Una web que<br>habla por tu marca.</h3><p>Diseño personalizado para tu próxima idea.</p><div class="mockgrid"><div></div><div></div><div></div><div></div></div></div></div></div>
+  </div>
+  <section id="servicios"><div class="wrap"><div class="sectionhead"><div class="eyebrow">Qué podemos crear</div><h2>Tu negocio merece una web hecha a su medida.</h2><p>Partimos de tus objetivos, tu estilo y las funciones que necesitas. Cada proyecto se define contigo antes de comenzar.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">✦</div><h3>Web para negocios</h3><p>Una presencia profesional para presentar tu marca, servicios, ubicación y formas de contacto.</p></article>
+      <article class="card"><div class="icon">▣</div><h3>Catálogos y tiendas</h3><p>Productos organizados para que tus visitantes conozcan lo que ofreces y sepan cómo comprar.</p></article>
+      <article class="card"><div class="icon">↗</div><h3>Landing pages</h3><p>Páginas enfocadas en una promoción, servicio o campaña, con una llamada a la acción clara.</p></article>
+    </div>
+  </div></section>
+  <section id="proceso"><div class="wrap"><div class="sectionhead"><div class="eyebrow">Cómo trabajamos</div><h2>De tu idea a una página publicada.</h2><p>Un proceso claro, con comunicación y aprobación en cada etapa.</p></div>
+    <div class="steps">
+      <article class="card"><div class="stepnum">01 / CONVERSAMOS</div><h3>Conocemos tu idea</h3><p>Nos cuentas sobre tu negocio, el estilo que te gusta y qué necesitas que haga tu web.</p></article>
+      <article class="card"><div class="stepnum">02 / DISEÑAMOS</div><h3>Preparamos tu propuesta</h3><p>Definimos estructura, contenido y apariencia. Revisas el avance y solicitas ajustes acordados.</p></article>
+      <article class="card"><div class="stepnum">03 / PUBLICAMOS</div><h3>Revisamos y entregamos</h3><p>Probamos la página en móvil y escritorio y coordinamos su publicación y entrega.</p></article>
+    </div>
+  </div></section>
+  <section id="portafolio"><div class="wrap"><div class="sectionhead"><div class="eyebrow">Demostraciones</div><h2>Ideas para imaginar lo que podemos construir.</h2><p>Estos son ejemplos de diseño, no trabajos atribuidos a clientes reales.</p></div>
+    <div class="work">
+      <article class="project"><div class="projectart">BLACK DIAMOND</div><div class="projectbody"><h3>Demo para barbería</h3><p>Ejemplo de página para un negocio local, con servicios, información y contacto.</p><p><a class="social" href="https://zencraftsito-coder.github.io/black-diamond-barber/" target="_blank" rel="noopener">Abrir demostración ↗</a></p></div></article>
+      <article class="project"><div class="projectart">YOUR BRAND / YOUR STYLE</div><div class="projectbody"><h3>Tu proyecto, tu estilo</h3><p>Podemos adaptar colores, secciones y funciones a distintos tipos de negocio, según el alcance acordado.</p></div></article>
+    </div>
+  </div></section>
+  <section id="contacto"><div class="wrap"><div class="cta"><div><div class="eyebrow">¿Tienes una idea?</div><h2>Cuéntanos qué página imaginas.</h2><p>Escríbenos y conversemos sobre tu proyecto y sus necesidades.</p></div><a class="btn" href="https://www.instagram.com/novadigital.studio.us/" target="_blank" rel="noopener">Contactar por Instagram</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong style="color:#fff;letter-spacing:.1em">NOVA DIGITAL</strong><br>Tu visión, nuestra creación.</div><div><a class="social" href="mailto:novadigitalhq26@gmail.com">novadigitalhq26@gmail.com</a><br><a class="social" href="https://www.instagram.com/novadigital.studio.us/" target="_blank" rel="noopener">@novadigital.studio.us</a></div><div>© <span id="year"></span> NOVA DIGITAL</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
